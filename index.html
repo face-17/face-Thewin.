@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Face / Thewin — Premium Download Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Quicksand:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="bg-blobs"></div>
+
+  <div class="wrap">
+
+    <header>
+
+      <h1>Face /<span> Thewin</span></h1>
+      <p class="sub">ดาวน์โหลดไฟล์ สคริปต์ และตัวช่วยปรับแต่งประสิทธิภาพ ♡</p>
+      <div class="bubble-row">
+        <span class="bubble">⚡ ปลอดภัย 100%</span>
+        <span class="bubble lav">✨ อ่านรายละเอียดใน Description ก่อนใช้งาน</span>
+      </div>
+    </header>
+
+
+
+    <div class="tabs">
+      <button class="tab active" onclick="switchTab('js',this)">🧡 Fivem Tools</button>
+      <button class="tab lav" onclick="switchTab('py',this)">🖤 Cmd & Tweaks</button>
+    </div>
+
+    <!-- FIVEM PANEL (using panel-js to preserve routing smoothly) -->
+    <div class="panel active" id="panel-js">
+      <div class="cards-grid">
+
+
+        <div class="snippet-card peach" data-title="Windows Optimizer GUI" data-lang="BAT" data-color="peach"
+          data-file="files/Run_Optimizer.bat,files/OptimizerGUI_Modern.ps1" data-size="15 KB" data-version="v2.0"
+          data-desc="โปรแกรมปรับแต่ง Windows แบบมีหน้าต่างเมนู (GUI) ใช้งานง่าย รวมฟังก์ชันล้างขยะและปรับแต่งความลื่นไหลไว้ในที่เดียว (ระบบจะดาวน์โหลด 2 ไฟล์ให้อัตโนมัติ)"
+          data-instruction="1. ระบบจะเริ่มดาวน์โหลด 2 ไฟล์ (Run_Optimizer.bat และ OptimizerGUI_Modern.ps1) พร้อมกัน&#10;2. นำทั้ง 2 ไฟล์ไปวางไว้ในโฟลเดอร์เดียวกัน&#10;3. ดับเบิลคลิกเปิดไฟล์ Run_Optimizer.bat เพื่อเปิดหน้าต่างโปรแกรม">
+          <span class="card-deco">🖥️</span>
+          <span class="card-icon">🎛️</span>
+          <div class="card-title">Windows Optimizer GUI</div>
+          <div class="card-desc">เครื่องมือปรับแต่งระบบและล้างไฟล์ขยะแบบมีหน้าต่างเมนู (ดาวน์โหลด 2 ไฟล์อัตโนมัติ)</div>
+          <div class="card-footer">
+            <span class="lang-pill peach">BAT+PS1</span>
+            <span class="size-pill peach">15 KB</span>
+            <button class="peek-btn" onclick="openDownloadModal(this.closest('.snippet-card'))">ดาวน์โหลด 📥</button>
+          </div>
+        </div>
+
+
+        <div class="snippet-card" data-title="Clear FiveM Cache" data-lang="BAT" data-color=""
+          data-file="files/clear_fivem_cache.bat" data-size="2.3 KB" data-version="v1.2" data-disabled="true"
+          data-desc="สคริปต์ .bat ประสิทธิภาพสูงสำหรับการล้างไฟล์แคช (Cache) และไฟล์ล็อก (Logs) ทั้งหมดของ FiveM โดยอัตโนมัติ ช่วยแก้ปัญหาเกมกระตุกและป้องกันอาการเกมหลุด (Crash)"
+          data-instruction="1. คลิกปุ่ม 'ดาวน์โหลดไฟล์ทันที' ด้านล่างเพื่อรับสคริปต์&#10;2. คลิกขวาที่ไฟล์ clear_fivem_cache.bat แล้วเลือก 'Run as Administrator' (รันในฐานะผู้ดูแลระบบ)&#10;3. รอจนหน้าต่าง CMD ดำเนินการลบไฟล์ขยะเสร็จสิ้นและปิดตัวลง&#10;4. เปิดเข้าเกมใหม่เพื่อรับความลื่นไหลและเสถียรภาพที่ดียิ่งขึ้น!">
+          <span class="card-deco">⚡</span>
+          <span class="card-icon">🗑️</span>
+          <div class="card-title">Clear FiveM Cache</div>
+          <div class="card-desc">สคริปต์ลบไฟล์แคชและล็อกขยะของ FiveM ป้องกันเกมเด้งและเพิ่มเฟรมเรต</div>
+          <div class="card-footer">
+            <span class="lang-pill">.BAT</span>
+            <span class="size-pill">2.3 KB</span>
+            <button class="peek-btn" onclick="openDownloadModal(this.closest('.snippet-card'))">ดูรายละเอียด 🔍</button>
+          </div>
+        </div>
+
+        <div class="snippet-card mint" data-title="FiveM FPS Config" data-lang="CFG" data-color="mint"
+          data-file="files/game_settings.cfg" data-size="1.8 KB" data-version="v1.0" data-disabled="true"
+          data-desc="ไฟล์การตั้งค่าระบบและกราฟิกที่ผ่านการปรับแต่งอย่างละเอียด เพื่อลดการทำงานที่ไม่จำเป็นของ GPU/CPU ปรับระบายขอบกราฟิกและการประมวลผล เพื่อความเร็วเฟรมเรตสูงสุดในการเล่นเกมสตรีมเมอร์"
+          data-instruction="1. ดาวน์โหลดไฟล์ game_settings.cfg ลงเครื่องคอมพิวเตอร์ของคุณ&#10;2. คัดลอกเนื้อหาหรือนำไฟล์นี้ไปประยุกต์ใช้ในส่วนของการตั้งค่ากราฟิกเกมของคุณ&#10;3. ปิด VSync และเปิดระบบประมวลผลหลายคอร์เพื่อขจัดอาการหน่วงหน้าจอ">
+          <span class="card-deco">🎮</span>
+          <span class="card-icon">⚙️</span>
+          <div class="card-title">FiveM FPS Config</div>
+          <div class="card-desc">ไฟล์คอนฟิกตั้งค่าระดับกราฟิกอย่างละเอียดเพื่อปลดล็อกเฟรมเรตให้ลื่นไหลสุดๆ</div>
+          <div class="card-footer">
+            <span class="lang-pill mint">.CFG</span>
+            <span class="size-pill mint">1.8 KB</span>
+            <button class="peek-btn" onclick="openDownloadModal(this.closest('.snippet-card'))">ดูรายละเอียด 🔍</button>
+          </div>
+        </div>
+
+
+
+      </div>
+    </div>
+
+    <!-- CMD PANEL (using panel-py to preserve routing smoothly) -->
+    <div class="panel" id="panel-py">
+      <div class="cards-grid">
+
+        <div class="snippet-card lav" data-title="Gaming Latency Booster" data-lang="REG" data-color="lav"
+          data-file="files/fps_booster.reg" data-size="1.2 KB" data-version="v2.0" data-disabled="true"
+          data-desc="สคริปต์ปรับแต่ง Windows Registry ที่ปลอดภัย ออกแบบมาเพื่อเพิ่มความเร็วในการตอบสนองของระบบ ลดคีย์บอร์ดและเมาส์ดีเลย์ ยกระดับความสำคัญของเกม (Games Thread Priority) และปิดการทำงานของ Game DVR"
+          data-instruction="1. ดาวน์โหลดไฟล์ fps_booster.reg&#10;2. ดับเบิลคลิกเปิดไฟล์ขึ้นมา&#10;3. คลิกปุ่ม 'Yes' เพื่อตอบตกลงการเพิ่ม Registry และคลิก 'OK'&#10;4. รีสตาร์ทคอมพิวเตอร์ของคุณ 1 ครั้ง เพื่อเริ่มการทำงานของการตอบสนองที่ฉับไวขึ้น!">
+          <span class="card-deco">⚙️</span>
+          <span class="card-icon">🚀</span>
+          <div class="card-title">Gaming Latency Booster</div>
+          <div class="card-desc">ไฟล์ Registry ลดย่อยดีเลย์เมาส์และคีย์บอร์ด พร้อมปรับ GPU Priority ให้รันเกมได้เต็มร้อย
+          </div>
+          <div class="card-footer">
+            <span class="lang-pill lav">.REG</span>
+            <span class="size-pill lav">1.2 KB</span>
+            <button class="peek-btn" onclick="openDownloadModal(this.closest('.snippet-card'))">ดูรายละเอียด 🔍</button>
+          </div>
+        </div>
+
+        <div class="snippet-card peach" data-title="Windows System Optimizer" data-lang="PS1" data-color="peach"
+          data-file="files/optimize_windows.ps1" data-size="2.1 KB" data-version="v1.5" data-disabled="true"
+          data-desc="สคริปต์ PowerShell สำหรับทำความสะอาดเครื่องระดับลึก เคลียร์โฟลเดอร์ Temp ทั่วทั้งเครื่อง, ล้างไฟล์ Prefetch ขยะ, ล้างแคชการดาวน์โหลด และ Flush DNS เคลียร์แคชระบบเครือข่ายให้ทำงานอย่างว่องไว"
+          data-instruction="1. คลิกปุ่มดาวน์โหลดไฟล์สคริปต์ optimize_windows.ps1&#10;2. คลิกขวาที่ไฟล์แล้วเลือก 'Run with PowerShell' (รันด้วยระบบ PowerShell)&#10;3. หากหน้าต่างถามยืนยันสิทธิ์ ให้คลิกอนุญาต เพื่อเข้าทำความสะอาดเครื่องอย่างสมบูรณ์แบบ">
+          <span class="card-deco">🛡️</span>
+          <span class="card-icon">🧼</span>
+          <div class="card-title">Windows System Optimizer</div>
+          <div class="card-desc">สคริปต์ทำความสะอาดระบบคอมพิวเตอร์ ลบไฟล์ขยะสะสม และรีเซ็ตการโหลดแคชเครือข่าย</div>
+          <div class="card-footer">
+            <span class="lang-pill peach">.PS1</span>
+            <span class="size-pill peach">2.1 KB</span>
+            <button class="peek-btn" onclick="openDownloadModal(this.closest('.snippet-card'))">ดูรายละเอียด 🔍</button>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+
+    <!-- STATS -->
+    <div class="stats-row">
+      <div class="stat-card">
+        <span class="stat-emoji">📦</span>
+        <span class="stat-num" id="stat-files">5</span>
+        <p class="stat-label">ไฟล์ดาวน์โหลดทั้งหมด</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-emoji">⚡</span>
+        <span class="stat-num" id="stat-downloaded">0</span>
+        <p class="stat-label">ยอดดาวน์โหลดแล้วทั้งหมด</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-emoji">📂</span>
+        <span class="stat-num" id="stat-categories">2</span>
+        <p class="stat-label">หมวดหมู่ไฟล์</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- DOWNLOAD MODAL -->
+  <div class="modal-wrap" id="modal" onclick="closeModalOutside(event)">
+    <div class="modal">
+      <div class="modal-top">
+        <div class="modal-icon-wrap" id="modal-icon">📥</div>
+        <div class="modal-text-group">
+          <span class="modal-title" id="modal-title">ชื่อไฟล์</span>
+          <div class="modal-meta-row">
+            <span class="modal-meta-tag" id="modal-version">v1.0</span>
+            <span class="modal-meta-tag-date">อัปเดตล่าสุด: วันนี้</span>
+          </div>
+        </div>
+        <span class="lang-pill modal-lang-pill" id="modal-lang-pill">BAT</span>
+        <button class="modal-close" onclick="document.getElementById('modal').classList.remove('open')"
+          aria-label="ปิด">✕</button>
+      </div>
+
+      <div class="modal-body-area">
+        <div class="modal-file-details">
+          <div class="detail-item">
+            <span class="detail-label">ขนาดไฟล์</span>
+            <span class="detail-val" id="modal-size">0.0 KB</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">ประเภทไฟล์</span>
+            <span class="detail-val" id="modal-type">Batch Script</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">ยอดดาวน์โหลด</span>
+            <span class="detail-val" id="modal-downloads">0 ครั้ง</span>
+          </div>
+        </div>
+
+        <div class="modal-desc-section">
+          <h3>📋 คำอธิบายไฟล์</h3>
+          <p id="modal-desc">คำอธิบายรายละเอียดการทำงาน...</p>
+        </div>
+
+        <div class="modal-instruction-section">
+          <h3>🛠️ ขั้นตอนการใช้งานไฟล์</h3>
+          <div class="instruction-box">
+            <pre id="modal-instruction">1. ดาวน์โหลดไฟล์...\n2. ทำตามขั้นตอน...</pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn-copy-full" id="btn-download-file" onclick="triggerDownload()">ดาวน์โหลดไฟล์ทันที 📥</button>
+        <button class="btn-copy-link" id="btn-copy-link" onclick="copyDownloadLink()">คัดลอกลิงก์ดาวน์โหลด 🔗</button>
+        <button class="btn-close-full" onclick="document.getElementById('modal').classList.remove('open')">ปิด</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    made with 💗 by Face / Thewin — Free Downloads ✨ [ IG:_face_17 ] [ Tiktok:face.201 ]
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>s
